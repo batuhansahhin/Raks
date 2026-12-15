@@ -118,6 +118,44 @@ export const PrivacyScreen: React.FC<PrivacyScreenProps> = ({ onClose }) => {
                 yalnızca 18 yaş ve üzeri oyuncular içindir.
               </Text>
             </View>
+
+            <View style={styles.section}>
+              <Text
+                style={[
+                  styles.sectionTitle,
+                  { fontFamily: getFont('bodyBold', fontsLoaded) },
+                ]}
+              >
+                4. Satın Alma Doğrulaması (RevenueCat)
+              </Text>
+              <Text
+                style={[
+                  styles.sectionBody,
+                  { fontFamily: getFont('body', fontsLoaded) },
+                ]}
+              >
+                Satın alımlarını doğrulamak ve cihaz değiştirdiğinde geri yükleyebilmen için RevenueCat hizmeti kullanılır. Bu hizmet yalnızca rastgele oluşturulan anonim bir kullanıcı kimliği, satın alınan ürün bilgisi ve mağaza işlem kaydını işler; ad, e-posta veya konum gibi kişisel veri işlemez.
+              </Text>
+            </View>
+
+            <View style={styles.section}>
+              <Text
+                style={[
+                  styles.sectionTitle,
+                  { fontFamily: getFont('bodyBold', fontsLoaded) },
+                ]}
+              >
+                5. İletişim
+              </Text>
+              <Text
+                style={[
+                  styles.sectionBody,
+                  { fontFamily: getFont('body', fontsLoaded) },
+                ]}
+              >
+                Soru önerisi, geri bildirim ve veri talepleri için Ayarlar ekranındaki Soru Öner formunu kullanabilirsin. Form üzerinden paylaştığın bilgiler yalnızca talebini yanıtlamak için kullanılır.
+              </Text>
+            </View>
           </ScrollView>
 
           <View style={styles.footer}>

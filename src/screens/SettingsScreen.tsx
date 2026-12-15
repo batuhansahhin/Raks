@@ -15,6 +15,7 @@ import {
   PixelRestoreIcon,
 } from '../components/svg/PixelIcons';
 import { useGame } from '../context/GameContext';
+import { SUGGESTION_FORM_URL } from '../config';
 import { soundService } from '../services/sound';
 import { COLORS, getFont } from '../theme/retroTheme';
 
@@ -64,10 +65,12 @@ export const SettingsScreen: React.FC<SettingsScreenProps> = ({
   };
 
   const handleSuggestQuestion = () => {
-    void Linking.openURL(
-      'mailto:destek@raksgames.com?subject=RAKS%20GAMES%20Soru%20%C3%96nerisi'
-    ).catch(() => {
-      setStatusMessage('Önerilerin için: destek@raksgames.com');
+    if (!SUGGESTION_FORM_URL) {
+      setStatusMessage('Soru öneri formu çok yakında açılacak.');
+      return;
+    }
+    void Linking.openURL(SUGGESTION_FORM_URL).catch(() => {
+      setStatusMessage('Form açılamadı. Lütfen daha sonra tekrar dene.');
     });
   };
 

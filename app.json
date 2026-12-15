@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "RAKS GAMES",
-    "slug": "raks-games",
+    "slug": "raks",
     "version": "1.0.0",
     "orientation": "landscape",
     "userInterfaceStyle": "dark",
@@ -45,6 +45,12 @@
           "backgroundColor": "#140B29"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2189ca2a-6076-4946-983e-db3260035005"
+      }
+    },
+    "owner": "batubuilds-team"
   }
 }

@@ -18,7 +18,7 @@ import {
  */
 export const REVENUECAT_CONFIG = {
   iosApiKey: 'appl_REPLACE_WITH_YOUR_REVENUECAT_IOS_KEY',
-  androidApiKey: 'goog_REPLACE_WITH_YOUR_REVENUECAT_ANDROID_KEY',
+  androidApiKey: 'goog_MVOyYJspMqVKxbjxEpYdbiBHrmz',
   entitlements: {
     vipAllAccess: 'vip_all_access',
     adultDeck: 'pack_yetiskin_18',
